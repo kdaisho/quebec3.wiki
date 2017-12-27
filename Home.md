@@ -1,0 +1,78 @@
+## Laravel mix
+### Devlopment
+#### npm run watch (npm run dev)
+Compiles Sass and JS
+### Production
+#### npm run production
+Minifies CSS and JS
+
+---
+## Blog Post
+### CSS selectors and properties
+````css
+h2 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    padding: 1.5rem 0 .5rem;
+}
+h3 {
+    font-weight: bold;
+    padding-bottom: .5rem;
+}
+p {
+    padding-bottom: 2rem;
+    line-height: 2rem;
+}
+img {
+    display: block;
+    margin: 0 auto .25rem;
+}
+div {
+    font-size: .85rem;
+    line-height: 1rem;
+    padding-bottom: 2rem;
+    text-align: center;
+}
+hr {
+    background: none;
+    border-top: 2px dashed #ccc;
+    padding: 1rem 0;
+}
+table {
+    border-collapse: collapse;
+    tr, th, td {
+        border: 1px solid #333;
+        padding: 3px 9px;
+        text-align: center;
+    }
+}
+ul, ol {
+    padding-bottom: 2rem;
+}
+ol {
+    padding-left: 1rem;
+}
+.ads {
+    margin-bottom: 2rem;
+}
+.iframe {
+    height: 0;
+    padding-bottom: 56.25%; /* 16:9 */
+    position: relative;
+    iframe {
+        height: 100%;
+        left: 0;
+        position: absolute;
+        top: 0;
+        width: 100%;
+    }
+}
+.quote {
+    background: #f4f4f4;
+    font-size: 1rem;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    line-height: 1.75rem;
+    text-align: left;
+}
+````
